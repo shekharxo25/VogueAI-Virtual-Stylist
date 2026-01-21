@@ -1,0 +1,7 @@
+{
+  "name": "VogueAI Virtual Stylist",
+  "description": "A high-end virtual stylist that transforms a single clothing item into complete, curated outfits using advanced AI vision and image generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
